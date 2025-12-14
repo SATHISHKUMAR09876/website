@@ -1,0 +1,97 @@
+/* TransmissionLine.css */
+.tl-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 5rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.tl-hero-header h1 {
+  font-size: 2.3rem;
+  text-align: center;
+  color: #ffffff;
+}
+
+.tl-hero {
+  background: #15803d;
+  border-radius: 18px;
+  padding: 2.5rem 1.5rem 2.8rem;
+  color: #e5e7eb;
+  margin-bottom: 2.5rem;
+}
+
+.tl-hero-subtitle {
+  max-width: 640px;
+  margin: 0.75rem auto 0;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.tl-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.tl-overview-image img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+}
+
+.tl-overview-text h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.tl-overview-text p {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.tl-section {
+  margin-bottom: 3.2rem;
+}
+
+.tl-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tl-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+.tl-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.25rem 1.4rem;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.tl-card h3 {
+  font-size: 1.02rem;
+  margin-bottom: 0.3rem;
+}
+
+.tl-card p {
+  font-size: 0.93rem;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .tl-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-hero {
+    border-radius: 0 0 18px 18px;
+  }
+}

@@ -1,0 +1,49 @@
+/* Page layout */
+.dt-page {
+  background-color: #f4f7fb;
+  padding-bottom: 3rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Hero */
+.dt-hero {
+  background-color: #166534;
+  color: #ffffff;
+  padding: 3rem 7%;
+}
+
+.dt-hero-inner {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.dt-hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.1rem;
+}
+
+.dt-hero p {
+  margin: 0;
+  max-width: 560px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Overview */
+.dt-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.3fr);
+  gap: 2rem;
+  align-items: center;
+  padding: 2.5rem 7%
+}
+
+.dt-process-image {
+  display: center;
+  max-width: 100%;      /* image will never be wider than 60% of the page */
+  height: auto;        /* keep aspect ratio */
+  margin: 2rem auto;   /* center with some space */
+  border-radius: 12px;
+                         /* optional: rounded corners */
+}
